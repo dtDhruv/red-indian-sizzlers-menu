@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#16110e">
+<title>Red Indian Sizzlers · Menu</title>
+<meta name="description" content="Menu of Red Indian Sizzlers, Kandivali West & Malad East: sizzlers, pizzas, pastas, Mexican, Chinese, Thai and more.">
+<style>
+:root{
+  --ink:#16110e; --ink-2:#2a211c; --paper:#f7f1e7; --paper-2:#efe6d6; --line:#e0d3bd;
+  --ember:#c8341c; --ember-2:#e8572e; --gold:#d9a44a; --muted:#7a6a5c; --green:#2f7d32;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.45}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+/* HERO */
+.hero{position:relative;color:#fff;background:var(--ink);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;background:url(img/sizzlers.jpg) center/cover;opacity:.38;z-index:-2;transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(120% 80% at 50% 110%,rgba(200,52,28,.55),transparent 60%),linear-gradient(180deg,rgba(22,17,14,.35),rgba(22,17,14,.92))}
+.hero-in{max-width:1080px;margin:0 auto;padding:56px 22px 40px}
+.eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(40px,9vw,84px);line-height:.95;margin:.25em 0 .2em;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--ember-2)}
+.hero p.lede{max-width:540px;color:#e9ddd0;font-size:17px;margin:0 0 22px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:99px;background:rgba(255,255,255,.06);backdrop-filter:blur(6px)}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:600;font-size:15px;padding:12px 18px;border-radius:99px;border:1px solid transparent;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--ember);color:#fff}
+.btn-primary:hover{background:var(--ember-2)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px}
+
+/* STICKY NAV */
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,241,231,.92);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1080px;margin:0 auto;padding:10px 22px 0}
+.search{position:relative}
+.search input{width:100%;font:inherit;font-size:16px;padding:11px 40px 11px 42px;border:1px solid var(--line);border-radius:12px;background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}
+.search input:focus{border-color:var(--ember);box-shadow:0 0 0 3px rgba(200,52,28,.15)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.search button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:20px;color:var(--muted);cursor:pointer;display:none;padding:4px 8px}
+.search.has button{display:block}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:10px 0 10px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;font-size:14px;font-weight:500;text-decoration:none;padding:7px 13px;border-radius:99px;border:1px solid var(--line);background:#fff;white-space:nowrap;transition:all .15s}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+main{max-width:1080px;margin:0 auto;padding:8px 22px 80px}
+
+/* CATEGORY TILES */
+.tiles-h{font-family:var(--serif);font-size:28px;margin:28px 0 14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tile{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;text-decoration:none;color:#fff;background:var(--ink-2)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.tile:hover img{transform:scale(1.06)}
+.tile span{position:absolute;inset:auto 0 0 0;padding:28px 12px 10px;font-weight:600;font-size:15px;line-height:1.15;background:linear-gradient(transparent,rgba(0,0,0,.78))}
+.tile small{display:block;font-weight:400;font-size:12px;opacity:.8;margin-top:2px}
+
+/* SECTIONS */
+.sec{padding-top:44px}
+.sec-head{display:grid;grid-template-columns:1fr;gap:18px;align-items:end;margin-bottom:10px}
+@media(min-width:760px){.sec-head{grid-template-columns:1.1fr 1fr}}
+.sec-img{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9;background:var(--paper-2)}
+.sec-img img{width:100%;height:100%;object-fit:cover}
+.sec-num{font-family:var(--serif);font-style:italic;color:var(--ember);font-size:15px}
+.sec h2{font-family:var(--serif);font-size:clamp(30px,5vw,44px);font-weight:600;line-height:1.05;margin:2px 0 8px;letter-spacing:-.01em}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:var(--paper-2);color:var(--ink-2)}
+.tag.jain{background:#e4f1e2;color:var(--green)}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.sub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ember);font-weight:700;margin:22px 0 2px}
+
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;column-gap:40px}
+@media(min-width:760px){.items{grid-template-columns:1fr 1fr}}
+.item{padding:14px 0;border-bottom:1px dashed var(--line);break-inside:avoid}
+.row{display:flex;align-items:baseline;gap:10px}
+.nm{font-weight:600;font-size:16px}
+.dots{flex:1;border-bottom:2px dotted #cdbda3;transform:translateY(-4px);min-width:16px}
+.pr{font-family:var(--serif);font-weight:600;font-size:17px;white-space:nowrap}
+.ds{font-size:14px;color:var(--muted);margin-top:3px}
+.vars{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.var{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:8px;padding:3px 9px}
+.var b{font-family:var(--serif);margin-left:4px}
+.hot{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--ember);border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+mark{background:#ffe2a8;color:inherit;border-radius:3px;padding:0 1px}
+.empty{display:none;text-align:center;padding:60px 0;color:var(--muted)}
+.hidden{display:none!important}
+
+/* FOOTER */
+footer{background:var(--ink);color:#e9ddd0}
+.foot{max-width:1080px;margin:0 auto;padding:44px 22px 90px;display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+footer h3{font-family:var(--serif);font-size:24px;margin:0 0 8px;color:#fff}
+footer a{color:var(--gold);text-decoration:none}
+footer p{margin:4px 0;font-size:15px}
+.fine{grid-column:1/-1;font-size:12px;color:#9c8b7c;border-top:1px solid #3a2f28;padding-top:16px}
+
+.top{position:fixed;right:16px;bottom:16px;z-index:30;width:46px;height:46px;border-radius:50%;border:0;background:var(--ember);color:#fff;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
+.top.show{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <div class="eyebrow">Kandivali West · Malad East</div>
+    <h1>Red Indian<br><em>Sizzlers</em></h1>
+    <p class="lede">Sizzlers, pizzas, pastas, Mexican, Chinese, Thai and Lebanese, all in one place.</p>
+    <div class="badges">
+      <span class="badge">🌿 Most dishes available in Jain</span>
+      <span class="badge" id="count"></span>
+    </div>
+    <div class="actions">
+      <a class="btn btn-primary" href="#menu">View menu</a>
+      <a class="btn btn-ghost" href="tel:+917304060666"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call to order</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/redindiansizzlers/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</header>
+
+<div class="bar" id="menu">
+  <div class="bar-in">
+    <label class="search" id="searchBox">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="q" type="search" placeholder="Search dishes — try “paneer”, “nachos”, “mojito”" autocomplete="off" aria-label="Search the menu">
+      <button type="button" id="clear" aria-label="Clear search">×</button>
+    </label>
+    <nav class="chips" id="chips" aria-label="Menu categories"></nav>
+  </div>
+</div>
+
+<main>
+  <section id="browse">
+    <h2 class="tiles-h">Browse the menu</h2>
+    <div class="tiles" id="tiles"></div>
+  </section>
+  <div id="sections"></div>
+  <div class="empty" id="empty">No dishes match “<span id="qv"></span>”.</div>
+</main>
+
+<footer>
+  <div class="foot">
+    <div>
+      <h3>Come, dine with us</h3>
+      <p>Kandivali West</p>
+      <p>Malad East</p>
+      <p><a href="https://maps.google.com/?q=Red+Indian+Sizzlers+Kandivali" target="_blank" rel="noopener">Open in Google Maps →</a></p>
+    </div>
+    <div>
+      <h3>Order &amp; enquiries</h3>
+      <p><a href="tel:+917304060666">+91 73040 60666</a></p>
+      <p><a href="tel:+919664837474">+91 96648 37474</a></p>
+      <p><a href="https://www.instagram.com/redindiansizzlers/" target="_blank" rel="noopener">@redindiansizzlers</a></p>
+    </div>
+    <div>
+      <h3>Good to know</h3>
+      <p>Most dishes can be prepared Jain — just ask.</p>
+      <p>Sandwiches &amp; burger: 11 AM to 7 PM.</p>
+      <p>Pizza stuffed crust: +₹95 / ₹145.</p>
+    </div>
+    <div class="fine">Prices in ₹. Taxes as applicable. Images are for illustration.</div>
+  </div>
+</footer>
+
+<button class="top" id="top" aria-label="Back to top">↑</button>
+
+<script>
+const MENU = [{"id":"soups","title":"Soups","group":"Starters","jain":true,"notes":["Soups"],"items":[{"name":"Lemon Coriander Soup","desc":"","prices":[{"l":"","p":"255"}],"sub":"Continental Soups"},{"name":"Minestrone Soup","desc":"","prices":[{"l":"","p":"325"}],"sub":"Continental Soups"},{"name":"Cream of French Onion Soup","desc":"","prices":[{"l":"","p":"305"}],"sub":"Continental Soups"},{"name":"Cream of Broccoli & Asparagus Soup","desc":"","prices":[{"l":"","p":"375"}],"sub":"Continental Soups"},{"name":"Tom Yum Soup","desc":"","prices":[{"l":"","p":"325"}],"sub":"Thai Soups"},{"name":"Thukpa Soup","desc":"","prices":[{"l":"","p":"365"}],"sub":"Thai Soups"},{"name":"Cream of Spinach","desc":"","prices":[{"l":"","p":"275"}],"sub":"Chinese Soups"},{"name":"Veg. Wanton Soup","desc":"","prices":[{"l":"","p":"365"}],"sub":"Chinese Soups"},{"name":"Cream of Tomato Soup","desc":"","prices":[{"l":"","p":"295"}],"sub":"Chinese Soups"},{"name":"Cream of Mushroom Soup","desc":"","prices":[{"l":"","p":"345"}],"sub":"Chinese Soups"},{"name":"Veg. Sweet Corn Soup","desc":"","prices":[{"l":"","p":"315"}],"sub":"Chinese Soups"},{"name":"Manchow Soup","desc":"","prices":[{"l":"","p":"385"}],"sub":"Chinese Soups"}]},{"id":"chinese-starters","title":"Chinese Starters","group":"Starters","jain":true,"notes":[],"items":[{"name":"Chinese Bhel","desc":"","prices":[{"l":"","p":"295"}],"sub":null},{"name":"Crispy Spring Roll","desc":"","prices":[{"l":"","p":"325"}],"sub":null},{"name":"Oriental Finger Roll","desc":"Exotic Veggies wrapped in finger shaped rolls","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Wok Tossed Vegetables","desc":"","prices":[{"l":"","p":"425"}],"sub":null},{"name":"Malaysian Cottage Cheese","desc":"Chunks of Paneer sauteed with bell peppers & crushed peanuts in Red Sauce","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Stir Fried Vegetables","desc":"Exotic Diced veggies tossed in olive oil & herbs","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Red Indian Chef's Special","desc":"","prices":[{"l":"","p":"475"}],"sub":null},{"name":"Veg Balls (In your choice of Sauce)(DRY)","desc":"","prices":[{"l":"","p":"345"}],"sub":null},{"name":"Crispy Veg (In your choice of Sauce)(DRY)","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Paneer (In your choice of Sauce)(DRY)","desc":"","prices":[{"l":"","p":"445"}],"sub":null},{"name":"Mushroom (In your choice of Sauce)(DRY)","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Water chestnut with Lotus Stem & Baby Corn tossed in Lemon Butter Garlic Sauce","desc":"","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Water chestnut with Lotus Stem & Baby Corn tossed in Black Bean Sauce","desc":"","prices":[{"l":"","p":"475"}],"sub":null},{"name":"Extra Schezwan 100gm","desc":"","prices":[{"l":"","p":"65"}],"sub":null},{"name":"Extra Schezwan 300gm","desc":"","prices":[{"l":"","p":"155"}],"sub":null}]},{"id":"mexican-starters","title":"Mexican Starters","group":"Starters","jain":true,"notes":["Mexican Starters"],"items":[{"name":"Tortilla Chips with Salsa Sauce","desc":"","prices":[{"l":"","p":"325"}],"sub":null},{"name":"Onion/Capsicum Rings","desc":"","prices":[{"l":"","p":"285"}],"sub":null},{"name":"Cajun Potatoes","desc":"","prices":[{"l":"","p":"385"}],"sub":null},{"name":"Cottage Cheese Fingers","desc":"","prices":[{"l":"","p":"435"}],"sub":null},{"name":"Veg. Cheese Quesadilla","desc":"","prices":[{"l":"","p":"445"}],"sub":null},{"name":"Golden Corn Cheese Balls","desc":"","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Mexican Beans Tacos","desc":"","prices":[{"l":"","p":"365"}],"sub":null},{"name":"Assorted Vegetables Tacos","desc":"","prices":[{"l":"","p":"475"}],"sub":null},{"name":"Nachos with Cheese Sauce","desc":"","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Nachos with Am Corn/Bean & Cheese Sauce","desc":"","prices":[{"l":"","p":"495"}],"sub":null},{"name":"Nachos with Assorted Vegies & Cheese Sauce","desc":"","prices":[{"l":"","p":"515"}],"sub":null},{"name":"Mexican Platter (Regular)","desc":"A Combination of Nachos, Cheese Corn Balls, Baby Corn Fingers, Onion & Capsicum rings","prices":[{"l":"","p":"535"}],"sub":null},{"name":"Mexican Platter (Large)","desc":"A Combination of Nachos, Cheese Corn Balls, Baby Corn Fingers, Onion & Capsicum rings","prices":[{"l":"","p":"735"}],"sub":null},{"name":"Extra Cheese Sauce 100ml","desc":"","prices":[{"l":"","p":"115"}],"sub":null},{"name":"Extra Cheese Sauce 300ml","desc":"","prices":[{"l":"","p":"255"}],"sub":null},{"name":"Extra Beans / Am. Corn","desc":"","prices":[{"l":"","p":"115"}],"sub":null},{"name":"Extra Salsa 100ml","desc":"","prices":[{"l":"","p":"75"}],"sub":null},{"name":"Extra Salsa 300ml","desc":"","prices":[{"l":"","p":"175"}],"sub":null},{"name":"Extra Mayonnaise","desc":"","prices":[{"l":"","p":"65"}],"sub":null}]},{"id":"potato-delights","title":"Potato Delights","group":"Starters","jain":true,"notes":["Potato Delights"],"items":[{"name":"French Fries","desc":"","prices":[{"l":"","p":"185"}],"sub":null},{"name":"Potato Nuggets","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Potato Wedges","desc":"","prices":[{"l":"","p":"235"}],"sub":null},{"name":"French Fries with Cheese Sauce","desc":"","prices":[{"l":"","p":"285"}],"sub":null},{"name":"Peri Peri Fries","desc":"","prices":[{"l":"","p":"245"}],"sub":null},{"name":"French Fries (In your choice of sauce)","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Baby Potatoes (In your choice of sauce)","desc":"","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Banana Finger Fries","desc":"","prices":[{"l":"","p":"225"}],"sub":null},{"name":"Banana Finger Fries (In your choice of sauce)","desc":"","prices":[{"l":"","p":"395"}],"sub":null}]},{"id":"baltic-side-walks","title":"Baltic Side Walks","group":"Starters","jain":true,"notes":["Baltic Side Walks"],"items":[{"name":"Bread Butter","desc":"2 Slices","prices":[{"l":"","p":"75"}],"sub":null},{"name":"Red Indian Special Burger","desc":"11 AM to 7 PM","prices":[{"l":"","p":"245"}],"sub":null},{"name":"Vegetable Sandwich","desc":"11 AM to 7 PM","prices":[{"l":"","p":"95"}],"sub":null},{"name":"Veg. Cheese Sandwich","desc":"11 AM to 7 PM","prices":[{"l":"","p":"165"}],"sub":null},{"name":"Veg. Grilled / Toast Sandwich","desc":"11 AM to 7 PM","prices":[{"l":"","p":"165"}],"sub":null},{"name":"Veg. Cheese Grilled Sandwich","desc":"11 AM to 7 PM","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Veg. Club Sandwich","desc":"11 AM to 7 PM","prices":[{"l":"","p":"265"}],"sub":null},{"name":"Peppery Chilly Cheese Toast","desc":"","prices":[{"l":"","p":"365"}],"sub":null},{"name":"Italian Garlic Bread","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Cheesy Italian Garlic Bread","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Italian Jain Bread","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Italian Jain Cheese Bread","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Bruschetta","desc":"","prices":[{"l":"","p":"395"}],"sub":null}]},{"id":"insalata","title":"Insalata","group":"Starters","jain":false,"notes":[],"items":[{"name":"Mexican Salad","desc":"","prices":[{"l":"","p":"385"}],"sub":null},{"name":"Russian Salad","desc":"","prices":[{"l":"","p":"385"}],"sub":null},{"name":"Mandarin Salad","desc":"","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Exotic Salad","desc":"","prices":[{"l":"","p":"435"}],"sub":null},{"name":"Greek Salad","desc":"Diced Veggies,Lettuce Leaves dressed in salad oil with herbs & garnished with feta Cheese","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Caesar Salad","desc":"Sundried Tomatoes, Croutors, Lollo Rosso, Ice berg etc. tossed in home made caesar dressing with herbs and parmesan cheese","prices":[{"l":"","p":"485"}],"sub":null}]},{"id":"mexican-delights","title":"Mexican Delights","group":"Mains","jain":true,"notes":["Mexican Delights"],"items":[{"name":"Mexican Rice","desc":"","prices":[{"l":"","p":"565"}],"sub":null},{"name":"Creamy Macaroni Mexicana","desc":"","prices":[{"l":"","p":"425"}],"sub":null}]},{"id":"enchiladas","title":"Enchiladas","group":"Mains","jain":true,"notes":["Enchiladas"],"items":[{"name":"Golden Corn Enchiladas","desc":"","prices":[{"l":"","p":"365"}],"sub":null},{"name":"Mushroom & Cheese Enchiladas","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Jain Enchiladas","desc":"","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Beans & Cheese Enchiladas","desc":"","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Beans & Corn Enchiladas","desc":"","prices":[{"l":"","p":"435"}],"sub":null},{"name":"Red Indian Special Enchiladas","desc":"","prices":[{"l":"","p":"485"}],"sub":null}]},{"id":"baked-hot-potatoes","title":"Baked Hot Potatoes","group":"Mains","jain":false,"notes":[],"items":[{"name":"Creamed Onion Roasted Garlic & Cheese","desc":"","prices":[{"l":"","p":"365"}],"sub":null},{"name":"Creamed Roasted Capsicum & Cheese","desc":"","prices":[{"l":"","p":"375"}],"sub":null},{"name":"Creamed Mushroom & Cheese","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Mexican Red Beans & Cheese","desc":"","prices":[{"l":"","p":"415"}],"sub":null},{"name":"Red Indian Special","desc":"Served with Bellpeppers, Am. Corn, Cottage Cheese & Spices","prices":[{"l":"","p":"465"}],"sub":null}]},{"id":"pizzas","title":"Pizzas","group":"Mains","jain":true,"notes":["Pizzas","Extra Charge for Stuffed Crust Rs.95/145."],"items":[{"name":"Italian Cheese Pizza","desc":"Italian Tomato Puree with Italian herbs & Mozzarella Cheese","prices":[{"l":"Regular","p":"245"},{"l":"Large","p":"395"}],"sub":null},{"name":"The Margherita","desc":"Basil & Tomato Slices","prices":[{"l":"Regular","p":"315"},{"l":"Large","p":"435"}],"sub":null},{"name":"Jain Cheese Pizza","desc":"Sp. Jain Tomato Puree with Capsicum, Corn & Olives","prices":[{"l":"Regular","p":"375"},{"l":"Large","p":"495"}],"sub":null},{"name":"Veg. Delight","desc":"Roasted Pepper, Tomato Cubes & Corn, Roasted Garlic & Herbs","prices":[{"l":"Regular","p":"375"},{"l":"Large","p":"505"}],"sub":null},{"name":"Mix Vegetable Pizza","desc":"Onion, Capsicum & Tomatoes","prices":[{"l":"Regular","p":"325"},{"l":"Large","p":"435"}],"sub":null},{"name":"Olive Garden","desc":"Black & Green Olives & Roasted Garlic & Herbs","prices":[{"l":"Regular","p":"395"},{"l":"Large","p":"525"}],"sub":null},{"name":"Veggie Lovers Pizza","desc":"Mixed Vegetables with Spices","prices":[{"l":"Regular","p":"365"},{"l":"Large","p":"485"}],"sub":null},{"name":"Farmer's Choice","desc":"Onion, Capsicum, Oregano, Tomatoes & Corn","prices":[{"l":"Regular","p":"405"},{"l":"Large","p":"545"}],"sub":null},{"name":"B.B.Q. Mushroom Pizza","desc":"B.B.Q. Mushroom with Sp. Onion, Capsicum","prices":[{"l":"Regular","p":"415"},{"l":"Large","p":"565"}],"sub":null},{"name":"Mac & Cheese Pizza","desc":"Cheese Macaroni Pasta topped with Black & Green Olives","prices":[{"l":"Regular","p":"435"},{"l":"Large","p":"475"}],"sub":null},{"name":"B.B.Q. Paneer Pizza","desc":"B.B.Q. Paneer with Sp. Onion, Capsicum","prices":[{"l":"Regular","p":"425"},{"l":"Large","p":"585"}],"sub":null},{"name":"Exotica","desc":"Slices of Red Yellow Capsicum with Black & Green Olives & Bits of Am. Corn","prices":[{"l":"Regular","p":"435"},{"l":"Large","p":"585"}],"sub":null},{"name":"Paneer Tikka","desc":"Tandoori Paneer with Olives & Spring Onion","prices":[{"l":"Regular","p":"455"},{"l":"Large","p":"585"}],"sub":null},{"name":"Red Indian Special","desc":"Mushroom, Jalapeno, Olives, Sundried Tomatoes Red & Yellow Capsicum","prices":[{"l":"Regular","p":"465"},{"l":"Large","p":"595"}],"sub":null},{"name":"Wild Country Classic Veg","desc":"Slices of Red & Yellow Capsicum with Sundried Tomatoes & Jalapenos","prices":[{"l":"Regular","p":"445"},{"l":"Large","p":"585"}],"sub":null},{"name":"Florentine","desc":"Chunks of Tandoori Paneer, Spring Onion & Spinach","prices":[{"l":"Regular","p":"465"},{"l":"Large","p":"605"}],"sub":null},{"name":"Tropical Pizza","desc":"Broccoli, Cottage Cheese, Zuccini, Bell Peppers, Olives & Baby Corn","prices":[{"l":"Regular","p":"485"},{"l":"Large","p":"655"}],"sub":null}]},{"id":"pizza-toppings","title":"Pizza Toppings","group":"Mains","jain":false,"notes":[],"items":[{"name":"Fresh Tomato Slices / Cubes","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Sp. Onion","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Spinach","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Garlic","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Jalapeno","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Green Peas","desc":"","prices":[{"l":"Regular","p":"30"},{"l":"Large","p":"40"}],"sub":null},{"name":"Capsicum","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Am. Corn","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Pineapple","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Oregano","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Basil","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Mushroom","desc":"","prices":[{"l":"Regular","p":"60"},{"l":"Large","p":"80"}],"sub":null},{"name":"Baby Corn","desc":"","prices":[{"l":"Regular","p":"40"},{"l":"Large","p":"60"}],"sub":null},{"name":"Olives (G/B)","desc":"","prices":[{"l":"Regular","p":"85"},{"l":"Large","p":"105"}],"sub":null},{"name":"Cottage Cheese","desc":"","prices":[{"l":"Regular","p":"95"},{"l":"Large","p":"115"}],"sub":null},{"name":"Sundried Tomatoes","desc":"","prices":[{"l":"Regular","p":"65"},{"l":"Large","p":"85"}],"sub":null},{"name":"B.B.Q. Mushroom","desc":"","prices":[{"l":"Regular","p":"95"},{"l":"Large","p":"115"}],"sub":null},{"name":"Red & Yellow Capsicum","desc":"","prices":[{"l":"Regular","p":"65"},{"l":"Large","p":"85"}],"sub":null},{"name":"X - Cheese","desc":"","prices":[{"l":"Regular","p":"95"},{"l":"Large","p":"115"}],"sub":null},{"name":"Tandoori Paneer","desc":"","prices":[{"l":"Regular","p":"105"},{"l":"Large","p":"135"}],"sub":null},{"name":"B.B.Q. Paneer","desc":"","prices":[{"l":"Regular","p":"105"},{"l":"Large","p":"135"}],"sub":null},{"name":"Broccoli","desc":"","prices":[{"l":"Regular","p":"65"},{"l":"Large","p":"85"}],"sub":null}]},{"id":"sizzlers","title":"Sizzlers","group":"Mains","jain":true,"notes":["Sizzlers"],"items":[{"name":"Saucy Garlic","desc":"","prices":[{"l":"Mini","p":"515"},{"l":"Normal","p":"695"}],"sub":null},{"name":"Veggie Pepper","desc":"","prices":[{"l":"Mini","p":"545"},{"l":"Normal","p":"735"}],"sub":null},{"name":"Smashy Potatoes","desc":"","prices":[{"l":"Mini","p":"545"},{"l":"Normal","p":"765"}],"sub":null},{"name":"Veg. Satellite","desc":"Garden fresh veggies with mushroom, Fresh cream & Cheese","prices":[{"l":"Mini","p":"575"},{"l":"Normal","p":"765"}],"sub":null},{"name":"Veg. Sizzler with Baked Beans, Noodles & Garlic Sauce","desc":"","prices":[{"l":"Mini","p":"565"},{"l":"Normal","p":"785"}],"sub":null},{"name":"Hearts on Fire","desc":"","prices":[{"l":"Mini","p":"585"},{"l":"Normal","p":"775"}],"sub":null},{"name":"Jain Special Sizzlers","desc":"","prices":[{"l":"Mini","p":"625"},{"l":"Normal","p":"805"}],"sub":null},{"name":"Veg. Spaghetti & Cheese","desc":"","prices":[{"l":"Mini","p":"595"},{"l":"Normal","p":"785"}],"sub":null},{"name":"Paneer Shaslik","desc":"","prices":[{"l":"Mini","p":"615"},{"l":"Normal","p":"835"}],"sub":null},{"name":"Exotic Veg. Sizzler","desc":"Veggies such as Broccoli, Red cabbage, Bell peppers, Babycorn etc.","prices":[{"l":"Mini","p":"675"},{"l":"Normal","p":"865"}],"sub":null},{"name":"Veg. Sizzler in B.B.Q. Paneer","desc":"","prices":[{"l":"Mini","p":"685"},{"l":"Normal","p":"875"}],"sub":null},{"name":"Oriental Veg. Sizzler","desc":"Diced veggies with cubes of Cottage cheese, Zucchini, Babycorn, Fries etc.","prices":[{"l":"Mini","p":"665"},{"l":"Normal","p":"895"}],"sub":null},{"name":"Paneer Satellite","desc":"Garden fresh veggies with Mushroom, Fresh cream & Cheese","prices":[{"l":"Mini","p":"675"},{"l":"Normal","p":"885"}],"sub":null},{"name":"Red Indian Special Sizzlers","desc":"Garden fresh veggies with Mushroom, Babycorn, Tandoori Paneer, Cheese & Bellpeppers","prices":[{"l":"Mini","p":"735"},{"l":"Normal","p":"965"}],"sub":null},{"name":"Extra Smyle","desc":"","prices":[{"l":"","p":"35"}],"sub":null},{"name":"Extra Cutlet Veg / Paneer / Jain","desc":"","prices":[{"l":"","p":"65/85/75"}],"sub":null},{"name":"Extra Mushroom","desc":"","prices":[{"l":"","p":"60"}],"sub":null},{"name":"Extra Cottage Cheese","desc":"","prices":[{"l":"","p":"75"}],"sub":null},{"name":"Extra Broccoli","desc":"","prices":[{"l":"","p":"85"}],"sub":null},{"name":"Extra Cheese","desc":"","prices":[{"l":"","p":"85"}],"sub":null},{"name":"Extra Spaghetti","desc":"","prices":[{"l":"","p":"105"}],"sub":null},{"name":"Extra Smashy Potatoes","desc":"","prices":[{"l":"","p":"155"}],"sub":null},{"name":"BBQ Paneer / Tandoori Paneer","desc":"","prices":[{"l":"","p":"125"}],"sub":null}]},{"id":"italian-delight","title":"Italian Delights","group":"Mains","jain":true,"notes":["Italian Delights"],"items":[{"name":"Italian Classic Risotto","desc":"A Traditional Italian Rice Cooked in Olive Oil & Flavoured with Italian Herbs & served with Creamy Rich Bechamel Sauce","prices":[{"l":"","p":"615"}],"sub":null},{"name":"Crespelle Verde","desc":"Exotic Veggies such as Broccoli, Zucchini, Bell Peppers & Baby Corn wrapped in Pancakes flavoured with herbs in Cheese Paprika Sauce","prices":[{"l":"","p":"695"}],"sub":null},{"name":"Gnoochi Della Chef","desc":"Potato Gnoochi, stuffed with Spinach & Golden Am. Corn Pebbles Tossed in Creamy Tomato Basil Sauce","prices":[{"l":"","p":"685"}],"sub":null},{"name":"Legume Al Forno","desc":"Garden fresh Vegetable along with Baby Corn & Mushroom which is Cooked in creamy rich Bechamel Sauce topped with bits of pineapple & served with warm Farmers Bread","prices":[{"l":"","p":"685"}],"sub":null},{"name":"La Verdure Pesto","desc":"","prices":[{"l":"","p":"715"}],"sub":null}]},{"id":"thai-cuisine","title":"Thai Cuisine","group":"Mains","jain":true,"notes":["Thai Cuisine"],"items":[{"name":"Green Thai Curry","desc":"Served with Steamed Rice","prices":[{"l":"","p":"685"}],"sub":null},{"name":"Red Thai Curry","desc":"Served with Steamed Rice","prices":[{"l":"","p":"685"}],"sub":null},{"name":"Pad Thai Noodles","desc":"","prices":[{"l":"","p":"585"}],"sub":null},{"name":"Pad Thai Rice","desc":"","prices":[{"l":"","p":"545"}],"sub":null},{"name":"Thai Pot Rice","desc":"","prices":[{"l":"","p":"685"}],"sub":null}]},{"id":"lasagne","title":"Lasagne","group":"Mains","jain":true,"notes":["Lasagne"],"items":[{"name":"Napoletana","desc":"Fresh Basil & Tomato Sauce & Topped with Cheese","prices":[{"l":"","p":"535"}],"sub":null},{"name":"Corn & Spinach","desc":"Sauteed Corn & Spinach in Cheese filling & Topped with Olives","prices":[{"l":"","p":"565"}],"sub":null},{"name":"Primavera","desc":"Assorted Garden Fresh Green Vegetables & Am. Corn in Cheese filling Topped with Marinara Sauce","prices":[{"l":"","p":"585"}],"sub":null},{"name":"Cannelonial Forno","desc":"Rolled Pasta dressed with stuffed Spinach, Herbs & Cheese Sauce","prices":[{"l":"","p":"635"}],"sub":null}]},{"id":"lebanese-cuisine","title":"Lebanese Cuisine","group":"Mains","jain":false,"notes":[],"items":[{"name":"Mediterranean Platter","desc":"Regular","prices":[{"l":"","p":"465"}],"sub":null},{"name":"Mediterranean Platter","desc":"Large","prices":[{"l":"","p":"685"}],"sub":null}]},{"id":"pasta","title":"Pastas","group":"Mains","jain":true,"notes":["Pasta"],"items":[{"name":"New Berg","desc":"A combination of fresh tomato, bechamel & creamy cheese sauce with basil & paprika","prices":[{"l":"","p":"635"}],"sub":null},{"name":"Al Formiara","desc":"Macaroni tossed in creamy cheese sauce with a sprinkle of basil tomato sauce flavoured with roasted garlic & pepper","prices":[{"l":"","p":"565"}],"sub":null},{"name":"Farfalle Paprika","desc":"Pasta in rich tomato sauce with vegetables, paprika & cheese","prices":[{"l":"","p":"645"}],"sub":null},{"name":"Sicilana","desc":"Penne Pasta in marinara sauce topped with roasted bell pepper","prices":[{"l":"","p":"585"}],"sub":null},{"name":"Arrabiata","desc":"Your choice of Pasta · Spicy Italian tomato sauce, with roasted garlic & Italian herbs with added vegetables","prices":[{"l":"","p":"665"}],"sub":null},{"name":"Pasta in Pesto Sauce","desc":"Spaghetti tossed in fresh basil garlic & parmesan cheese sauce & topped with bell pepper & cherry tomato","prices":[{"l":"","p":"695"}],"sub":null},{"name":"Alfredo","desc":"Pasta in rich fresh cream & cheese sauce, dressed up with olives","prices":[{"l":"","p":"685"}],"sub":null},{"name":"Con Funghi Cremia","desc":"A mix of mushroom, babycorn & veggies tossed in creamy cheese sauce","prices":[{"l":"","p":"635"}],"sub":null},{"name":"Agloi Olio","desc":"Pasta tossed in garlic & herbs with parmesan cheese","prices":[{"l":"","p":"685"}],"sub":null},{"name":"Extra Vegetables Toppings","desc":"","prices":[{"l":"","p":"105"}],"sub":null},{"name":"Extra Cheese Toppings","desc":"","prices":[{"l":"","p":"95"}],"sub":null}]},{"id":"main-course","title":"Chinese Main Course","group":"Mains","jain":true,"notes":["Main Course"],"items":[{"name":"Veg. Balls (Your Choice of Sauce)(Gravy)","desc":"","prices":[{"l":"","p":"425"}],"sub":null},{"name":"Vegetable Schezwan Gravy","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Mushroom (Your choice of sauce)","desc":"Chilly/Manchurian/Garlic/Ginger/ Hong Kong/Schezwan/Black Bean","prices":[{"l":"","p":"485"}],"sub":null},{"name":"Paneer (Your choice of sauce)","desc":"Chilly/Manchurian/Garlic/Ginger/ Hong Kong/Schezwan/Black Bean","prices":[{"l":"","p":"545"}],"sub":null},{"name":"Red Indian Special Vegetables","desc":"Diced Vegetables with Paneer, Baby Corn & Mushroom in Red Sauce","prices":[{"l":"","p":"565"}],"sub":null}]},{"id":"rice-noodles","title":"Rice & Noodles","group":"Mains","jain":true,"notes":["Rice & Noodles"],"items":[{"name":"Steamed Rice","desc":"","prices":[{"l":"","p":"155"}],"sub":null},{"name":"Spring Onion Fried Rice","desc":"","prices":[{"l":"","p":"275"}],"sub":null},{"name":"Hakka Noodles","desc":"","prices":[{"l":"","p":"345"}],"sub":null},{"name":"Veg. Fried Rice","desc":"","prices":[{"l":"","p":"365"}],"sub":null},{"name":"Mushroom Fried Rice","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Schezwan Noodles","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Schezwan Rice","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Combination Rice","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Burnt Garlic Fried Rice","desc":"","prices":[{"l":"","p":"385"}],"sub":null},{"name":"Singapore Noodles","desc":"","prices":[{"l":"","p":"375"}],"sub":null},{"name":"Hong Kong Noodles","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Singapore Rice","desc":"","prices":[{"l":"","p":"385"}],"sub":null},{"name":"Hong Kong Rice","desc":"","prices":[{"l":"","p":"395"}],"sub":null},{"name":"Combination Schezwan Rice","desc":"","prices":[{"l":"","p":"435"}],"sub":null}]},{"id":"chop-suey","title":"Chop Suey","group":"Mains","jain":true,"notes":["Chop Suey"],"items":[{"name":"American Chop Suey","desc":"","prices":[{"l":"","p":"435"}],"sub":null},{"name":"Chinese Chop Suey","desc":"","prices":[{"l":"","p":"445"}],"sub":null},{"name":"Triple Schezwan","desc":"","prices":[{"l":"","p":"645"}],"sub":null},{"name":"Chinese Pot Rice","desc":"","prices":[{"l":"","p":"665"}],"sub":null}]},{"id":"desserts","title":"Desserts","group":"Desserts & Drinks","jain":false,"notes":[],"items":[{"name":"Vanilla Ice Cream","desc":"","prices":[{"l":"","p":"105"}],"sub":null},{"name":"Strawberry Crush Ice Cream","desc":"","prices":[{"l":"","p":"145"}],"sub":null},{"name":"Caramel Custard","desc":"","prices":[{"l":"","p":"165"}],"sub":null},{"name":"Belgium Chocolate Ice Cream","desc":"","prices":[{"l":"","p":"165"}],"sub":null},{"name":"Vanilla with Hot Chocolate Sauce","desc":"","prices":[{"l":"","p":"195"}],"sub":null},{"name":"Classic Chocolate Mousse","desc":"","prices":[{"l":"","p":"195"}],"sub":null},{"name":"Sizzling Brownie with Vanilla / Strawberry crush (Single)","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Sizzling Brownie with Vanilla / Strawberry crush (Double)","desc":"","prices":[{"l":"","p":"485"}],"sub":null}]},{"id":"thirst-quenchers","title":"Thirst Quenchers","group":"Desserts & Drinks","jain":false,"notes":[],"items":[{"name":"Mineral Water","desc":"","prices":[{"l":"","p":"25"}],"sub":null},{"name":"Fresh Lime Juice","desc":"","prices":[{"l":"","p":"85"}],"sub":null},{"name":"Fresh Lime Soda","desc":"","prices":[{"l":"","p":"145"}],"sub":null},{"name":"Appy Fizz","desc":"","prices":[{"l":"","p":"95"}],"sub":null},{"name":"Lemon Ice Tea","desc":"","prices":[{"l":"","p":"185"}],"sub":null},{"name":"Peach Ice Tea","desc":"","prices":[{"l":"","p":"265"}],"sub":null},{"name":"Raspberry Ice Tea","desc":"","prices":[{"l":"","p":"245"}],"sub":null},{"name":"Ice Coffee","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"NesCoffee","desc":"","prices":[{"l":"","p":"95"}],"sub":null},{"name":"Cold Coffee","desc":"","prices":[{"l":"","p":"265"}],"sub":null},{"name":"Cold Coffee with Ice Cream","desc":"","prices":[{"l":"","p":"295"}],"sub":null}]},{"id":"mocktails","title":"Mocktails","group":"Desserts & Drinks","jain":false,"notes":[],"items":[{"name":"Blue Lagoon","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Virgin Pina Colada","desc":"","prices":[{"l":"","p":"295"}],"sub":null},{"name":"Kiwi Punch","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Kiwi Cooler","desc":"","prices":[{"l":"","p":"215"}],"sub":null},{"name":"Virgin Mojito","desc":"","prices":[{"l":"","p":"265"}],"sub":null},{"name":"Black Current Mojito","desc":"","prices":[{"l":"","p":"285"}],"sub":null},{"name":"Guava Mojito","desc":"","prices":[{"l":"","p":"285"}],"sub":null}]},{"id":"milk-shakes","title":"Milk Shakes","group":"Desserts & Drinks","jain":false,"notes":[],"items":[{"name":"Chocolate","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Blue Berry","desc":"","prices":[{"l":"","p":"295"}],"sub":null},{"name":"Mango Delight Shake","desc":"","prices":[{"l":"","p":"315"}],"sub":null},{"name":"Strawberry Crush Ice Cream Shake","desc":"","prices":[{"l":"","p":"295"}],"sub":null},{"name":"Vanilla Milk Shake","desc":"","prices":[{"l":"","p":"265"}],"sub":null},{"name":"Creamy Avocado Shake","desc":"","prices":[{"l":"","p":"315"}],"sub":null}]}];
+const SPECIAL = /red indian special|chef'?s special|red indian chef/i;
+const $ = s => document.querySelector(s);
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const total = MENU.reduce((n, c) => n + c.items.length, 0);
+$("#count").textContent = `${total} dishes · ${MENU.length} sections`;
+
+$("#chips").innerHTML = MENU.map(c => `<a class="chip" href="#${c.id}" data-id="${c.id}">${esc(c.title)}</a>`).join("");
+$("#tiles").innerHTML = MENU.map(c => `<a class="tile" href="#${c.id}"><img loading="lazy" src="img/${c.id}.jpg" alt=""><span>${esc(c.title)}<small>${c.items.length} items</small></span></a>`).join("");
+
+function priceHTML(it){
+  if (it.prices.length === 1 && !it.prices[0].l) return `<span class="dots"></span><span class="pr">₹${it.prices[0].p}</span>`;
+  const from = Math.min(...it.prices.map(p => parseInt(p.p)));
+  return `<span class="dots"></span><span class="pr">from ₹${from}</span>`;
+}
+function itemHTML(it){
+  const vars = it.prices.length > 1 || it.prices[0].l
+    ? `<div class="vars">${it.prices.map(p => `<span class="var">${esc(p.l || "")}<b>₹${p.p}</b></span>`).join("")}</div>` : "";
+  const hot = SPECIAL.test(it.name) ? `<span class="hot">House special</span>` : "";
+  return `<li class="item" data-k="${esc((it.name+" "+it.desc).toLowerCase())}">
+    <div class="row"><span class="nm">${esc(it.name)}${hot}</span>${priceHTML(it)}</div>
+    ${it.desc ? `<div class="ds">${esc(it.desc)}</div>` : ""}${vars}</li>`;
+}
+$("#sections").innerHTML = MENU.map((c, i) => {
+  let body = "", sub = undefined, buf = [];
+  const flush = () => { if (buf.length) body += `<ul class="items">${buf.join("")}</ul>`; buf = []; };
+  c.items.forEach(it => {
+    if (it.sub !== sub) { flush(); sub = it.sub; if (sub) body += `<div class="sub">${esc(sub)}</div>`; }
+    buf.push(itemHTML(it));
+  });
+  flush();
+  return `<section class="sec" id="${c.id}">
+    <div class="sec-head">
+      <div><div class="sec-num">${String(i+1).padStart(2,"0")} — ${esc(c.group)}</div>
+        <h2>${esc(c.title)}</h2>
+        <div class="tags">${c.jain ? `<span class="tag jain">🌿 Jain available</span>` : ""}<span class="tag">${c.items.length} items</span></div>
+        ${c.notes.map(n => `<div class="note">${esc(n)}</div>`).join("")}
+      </div>
+      <div class="sec-img"><img loading="lazy" src="img/${c.id}.jpg" alt="${esc(c.title)}"></div>
+    </div>${body}</section>`;
+}).join("");
+
+// Scroll-spy for chips
+const chips = [...document.querySelectorAll(".chip")];
+const spy = new IntersectionObserver(es => {
+  es.forEach(e => {
+    if (!e.isIntersecting) return;
+    chips.forEach(ch => ch.classList.toggle("on", ch.dataset.id === e.target.id));
+    const on = chips.find(ch => ch.dataset.id === e.target.id);
+    on && on.scrollIntoView({inline:"center", block:"nearest", behavior:"smooth"});
+  });
+}, {rootMargin:"-130px 0px -65% 0px"});
+document.querySelectorAll(".sec").forEach(s => spy.observe(s));
+
+// Search
+const q = $("#q");
+function hl(el, term){
+  el.querySelectorAll(".nm,.ds").forEach(n => {
+    if (!n.dataset.raw) n.dataset.raw = n.innerHTML;
+    n.innerHTML = term ? n.dataset.raw.replace(new RegExp("(" + term.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")(?![^<]*>)","gi"), "<mark>$1</mark>") : n.dataset.raw;
+  });
+}
+function search(){
+  const t = q.value.trim().toLowerCase();
+  $("#searchBox").classList.toggle("has", !!t);
+  $("#browse").classList.toggle("hidden", !!t);
+  let any = false;
+  document.querySelectorAll(".sec").forEach(sec => {
+    let n = 0;
+    sec.querySelectorAll(".item").forEach(li => {
+      const ok = !t || li.dataset.k.includes(t) || sec.querySelector("h2").textContent.toLowerCase().includes(t);
+      li.classList.toggle("hidden", !ok); if (ok) n++; hl(li, t);
+    });
+    sec.querySelectorAll(".sub").forEach(s => { const ul = s.nextElementSibling; s.classList.toggle("hidden", !ul.querySelector(".item:not(.hidden)")); });
+    sec.classList.toggle("hidden", n === 0); if (n) any = true;
+  });
+  chips.forEach(ch => ch.classList.toggle("hidden", !!t && $("#" + ch.dataset.id).classList.contains("hidden")));
+  $("#empty").style.display = any ? "none" : "block";
+  $("#qv").textContent = q.value;
+}
+q.addEventListener("input", search);
+$("#clear").onclick = () => { q.value = ""; search(); q.focus(); };
+
+const top = $("#top");
+addEventListener("scroll", () => top.classList.toggle("show", scrollY > 900), {passive:true});
+top.onclick = () => scrollTo({top:0});
+</script>
+</body>
+</html>
